@@ -29,16 +29,19 @@
      https://simonwillison.net/2025/Dec/18/code-proven-to-work ;
      https://github.com/obra/dotfiles/blob/main/.claude/CLAUDE.md ;
      https://alex-jacobs.com/posts/claudemd/ (2026-10-23);
-     G2.3 own rule (2026-11-20) -->
+     G2.3 own rule (2026-11-20, extended 2026-12-01) -->
 
 - G2.1 Before calling something done or passing, run the project's checks and
   quote the result. Mark anything unchecked as "unverified", and say so if a
   project has no checks.
 - G2.2 Fix the code, not the test. Never delete, skip or loosen tests, add
   suppressions or disable CI steps without asking.
-- G2.3 Before saying something is uncommitted, only staged or not pushed,
-  re-read the current state (`git status`, `git log`, `git fetch` for
-  remotes); I may have committed in the meantime.
+- G2.3 Never state or act on repository status from memory or earlier output
+  in the conversation: what is committed, staged, pushed, ahead/behind, which
+  branches or remote commits exist, PR state. Verify it right before you
+  report it, ask me about it, or base an action on it (`git status`,
+  `git log`, `git fetch` for remotes, `gh` for PRs); I may have changed it
+  in the meantime.
 
 ## G3 Root causes
 
