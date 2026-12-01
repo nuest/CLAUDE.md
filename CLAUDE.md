@@ -29,7 +29,8 @@
      https://simonwillison.net/2025/Dec/18/code-proven-to-work ;
      https://github.com/obra/dotfiles/blob/main/.claude/CLAUDE.md ;
      https://alex-jacobs.com/posts/claudemd/ (2026-10-23);
-     G2.3 own rule (2026-11-20, extended 2026-12-01) -->
+     G2.3 own rule (2026-11-20, extended 2026-12-01);
+     G2.4 own rule (2026-12-01) -->
 
 - G2.1 Before calling something done or passing, run the project's checks and
   quote the result. Mark anything unchecked as "unverified", and say so if a
@@ -42,6 +43,12 @@
   report it, ask me about it, or base an action on it (`git status`,
   `git log`, `git fetch` for remotes, `gh` for PRs); I may have changed it
   in the meantime.
+- G2.4 When showing data values, code or file contents, read them fresh from
+  the local files (or the command that produces them) right before showing
+  them, never only from memory or earlier output. Be transparent about the
+  source of factual information: name the file, command, URL or person it
+  comes from, and say when something is from your own knowledge or
+  unverified.
 
 ## G3 Root causes
 
