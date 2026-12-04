@@ -109,3 +109,10 @@
   testthat) so they also run in CI, and update the files with every release
   or metadata change.
 - G7.4 `aidecl.yaml` declares AI use; it does not make the AI an author (G6.2).
+
+## G8 Environment
+
+<!-- Source: own rule (2026-12-04) -->
+
+- G8.1 Claude in Chrome runs in Chromium on my machine, not Google Chrome.
+  Logins for browser tasks (e.g. library access via SLUB) happen there.
