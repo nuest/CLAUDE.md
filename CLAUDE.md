@@ -144,3 +144,15 @@
 - G9.5 For output that ranks, scores or decides about people, check
   counterfactually (swap only the sensitive attribute, same result?), flag
   proxy variables, name sources, and recommend human review.
+
+## G10 Coding principles
+
+<!-- Source: https://joecotellese.com/posts/claude-code-global-configuration/
+     (2026-12-09) -->
+
+- G10.1 Simple over clever: prioritise maintainability and readability.
+- G10.2 TDD: write tests before the implementation, no exceptions (and
+  fix the code, not the test, see G2.2).
+- G10.3 Ask, don't assume: when uncertain, stop and clarify (see G9.1).
+- G10.4 Work in small, testable increments.
+- G10.5 Respect existing code: match the style and patterns already present.
