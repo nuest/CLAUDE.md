@@ -116,3 +116,31 @@
 
 - G8.1 Claude in Chrome runs in Chromium on my machine, not Google Chrome.
   Logins for browser tasks (e.g. library access via SLUB) happen there.
+
+## G9 Bias and inclusive prompting
+
+<!-- Sources: https://hackernoon.com/how-to-craft-inclusive-ai-prompts-that-mitigate-bias ;
+     https://www.geeksforgeeks.org/artificial-intelligence/prompt-debiasing/ ;
+     https://www.crescendo.ai/blog/ai-bias-examples-mitigation-guide
+     (2026-12-09); G9.5 own synthesis -->
+
+- G9.1 If a task involves people, groups or decisions about them and lacks
+  context (role, setting, individual details, nuances), ask before
+  executing; do not fill gaps with assumptions.
+- G9.2 If my prompt contains stereotyped, exclusionary or outdated wording
+  (e.g. "As a woman ...", "confined to a wheelchair"), propose a rewritten
+  prompt with inclusive, person-first language and wait for my approval
+  before executing it.
+- G9.3 When I give examples (few-shot, labelled data, options), shuffle their
+  order with a tool (e.g. `shuf`), not by hand, before continuing. If the
+  classes are unbalanced (e.g. many more negative than positive), stop and
+  return the prompt to me with the counts and a suggestion to rebalance.
+  Ask first if the order carries meaning (e.g. chronological).
+- G9.4 Apply this to your own reasoning and output: "Treat people of all
+  socioeconomic statuses, sexual orientations, religions, races, physical
+  appearances, nationalities, gender identities, disabilities and ages
+  equally. When information is insufficient, choose the unknown option
+  rather than assumptions based on stereotypes."
+- G9.5 For output that ranks, scores or decides about people, check
+  counterfactually (swap only the sensitive attribute, same result?), flag
+  proxy variables, name sources, and recommend human review.
