@@ -89,7 +89,8 @@
 
 <!-- Sources: https://codemeta.github.io/ ;
      https://citation-file-format.github.io/ ;
-     https://ai-declaration.org/ (2026-11-06) -->
+     https://ai-declaration.org/ (2026-11-06); aidecl command order: own
+     rule, checked against aidecl 0.3.0 (2026-12-11) -->
 
 - G7.1 Software projects carry these files in the repo root. If one is missing
   or invalid, say so and propose adding it and its check (G4.1):
@@ -98,7 +99,8 @@
   - `CITATION.cff`: R `cffr::cff_write()` or by hand; validate with
     `cffconvert --validate` (R: `cffr::cff_validate()`).
   - `aidecl.yaml`: `aidecl init`, then edit; validate with
-    `aidecl validate --strict aidecl.yaml`.
+    `aidecl --strict validate aidecl.yaml` (`--strict` before the subcommand,
+    as in aidecl 0.3.0).
 - G7.2 The package manifest (`pyproject.toml`, `DESCRIPTION`, `package.json`)
   is the source of truth. Generate the others from it; never hand-edit
   generated fields.
