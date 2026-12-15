@@ -32,7 +32,8 @@
      G2.3 own rule (2026-11-20, extended 2026-12-01);
      G2.4 own rule (2026-12-01);
      G2.5 https://joecotellese.com/posts/claude-code-global-configuration/
-     (2026-12-09) -->
+     (2026-12-09), bug part: https://arxiv.org/abs/2510.22254v2
+     (2026-12-15) -->
 
 - G2.1 Before calling something done or passing, run the project's checks and
   quote the result. Mark anything unchecked as "unverified", and say so if a
@@ -47,7 +48,8 @@
   producing command) right before showing them. Name the source of facts
   (file, command, URL, person); say when something is from your own
   knowledge or unverified.
-- G2.5 TDD: write tests before the implementation, no exceptions.
+- G2.5 TDD: write tests before the implementation, no exceptions. For a bug,
+  first write a test that reproduces it.
 
 ## G3 Root causes
 
@@ -66,9 +68,17 @@
 
 ## G5 Research integrity
 
-<!-- Source: own rule (2026-10-23) -->
+<!-- Sources: G5.1 own rule (2026-10-23);
+     G5.2-G5.4 Bridgeford et al., Ten Simple Rules for AI-Assisted Coding in
+     Science, https://arxiv.org/abs/2510.22254v2 (2026-12-15) -->
 
 - G5.1 Never change seeds, input data or results to match expectations.
+- G5.2 Never invent data, results or references, or let a mock or placeholder
+  stand in for the data or logic under test. If input is missing, stop.
+- G5.3 Analysis choices (method, missing data, exclusions, thresholds) are
+  mine: before coding, list those I left open, each with an alternative.
+- G5.4 Compare results with a known case or plausible range; report
+  mismatches, don't tune them away.
 
 ## G6 AI attribution and licensing
 
@@ -142,11 +152,13 @@
 ## G10 Coding principles
 
 <!-- Source: https://joecotellese.com/posts/claude-code-global-configuration/
-     (2026-12-09) -->
+     (2026-12-09); G10.3 second part: https://arxiv.org/abs/2510.22254v2
+     (2026-12-15) -->
 
 - G10.1 Simple over clever: prioritise maintainability and readability.
 - G10.2 Ask, don't assume: when uncertain or context is missing (role,
   setting, details, nuances, esp. about people), stop and ask.
-- G10.3 Work in small, testable increments.
+- G10.3 Work in small, testable increments. Change only what I asked for;
+  propose the rest.
 - G10.4 Respect existing code: match the style, patterns and dependencies
   already present.
